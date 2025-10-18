@@ -1,6 +1,6 @@
-Welcome to the kate_pdf_converter wiki!
+Welcome to kate_pdf_converter's wiki!
 
-Form more information, please visit the kate website:
+For more information, please visit the kate's website:
 
 https://christian-mv.github.io/kate_pdf_converter/kate_website.html
 Enjoy Kate!!
